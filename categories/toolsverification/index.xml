@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Tools:Verification on Awesome resources for Hardware Description</title>
+    <link>https://hdl.github.io/awesome/categories/toolsverification/</link>
+    <description>Recent content in Tools:Verification on Awesome resources for Hardware Description</description>
+    <generator>Hugo -- gohugo.io</generator><atom:link href="https://hdl.github.io/awesome/categories/toolsverification/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Axiom</title>
+      <link>https://hdl.github.io/awesome/items/axiom/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://hdl.github.io/awesome/items/axiom/</guid>
+      <description>&amp;ldquo;Axiom plants one-line faults in a Verilog module, reruns its cocotb tests on each one, and lists the faults that got through. Yosys sets aside faults that it can prove harmless, and each remaining miss comes with a short run of inputs that shows it, where one is found.&amp;quot;
+ Written In: Python Requires: cocotb 2, Icarus Verilog and Yosys  </description>
+    </item>
+    
+  </channel>
+</rss>
