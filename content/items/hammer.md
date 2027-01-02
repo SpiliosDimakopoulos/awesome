@@ -6,12 +6,16 @@ links:
   gh: ucb-bar/hammer
   docs: https://hammer-vlsi.readthedocs.io
   web: https://fires.im/micro19-slides-pdf/04_hammer_vlsi.pdf
+categories:
+  - "Tools:IC Design"
+  - "Tools:Managers"
 tags: []
 talk: 218
 ---
 
-This is a long description...
-<!--more-->
-... about HAMMER.
+Hammer generates the scripts for the physical design tools of an ASIC flow and passes the output of one step, such as synthesis,
+to the next one. What is specific to a tool or a technology is in plugins, so the rest of the flow can be reused in another project.
 
-*"Hammer is an integral component of UC Berkeley Architecture Research's [Chipyard framework](https://github.com/ucb-bar/chipyard). Useful documentation for how an example block is pushed through the VLSI flow with Hammer in the free ASAP7 PDK is at https://chipyard.readthedocs.io/en/latest/VLSI"*.
+The repository has technology plugins for ASAP7, Sky130 and Nangate45. Hammer is part of
+[Chipyard](https://github.com/ucb-bar/chipyard), which documents
+[example flows](https://chipyard.readthedocs.io/en/latest/VLSI) for ASAP7 and Sky130.
