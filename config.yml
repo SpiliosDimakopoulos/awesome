@@ -34,6 +34,7 @@ params:
     "Tools": ""
     "Tools:Bitgen": ""
     "Tools:Grammars": ""
+    "Tools:IC Design": "schematic, layout, viewing and verification tools for integrated circuits"
     "Tools:Intermediate Representation": ""
     "Tools:Managers": ""
     "Tools:Package Managers": ""
